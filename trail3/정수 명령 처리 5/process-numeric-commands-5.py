@@ -12,4 +12,17 @@ for _ in range(N):
         num.append(0)
 
 # Please write your code here.
-print(num)
+arr = []   # 동적 배열
+
+for i in range(N):
+    if command[i] == "push_back":
+        arr.append(num[i])        # 맨 뒤에 넣기
+
+    elif command[i] == "pop_back":
+        arr.pop()                 # 맨 뒤 삭제
+
+    elif command[i] == "size":
+        print(len(arr))           # 개수 출력
+
+    elif command[i] == "get":
+        print(arr[num[i] - 1])    # k번째 출력 (1번부터 세니까 -1)
