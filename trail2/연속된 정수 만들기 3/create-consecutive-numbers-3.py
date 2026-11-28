@@ -1,6 +1,4 @@
-a = list(map(int, input().split()))
 
-# Please write your code here.
 
 a, b, c = sorted(map(int, input().split()))
 
