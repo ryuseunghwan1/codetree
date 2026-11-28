@@ -12,3 +12,4 @@ for _ in range(N):
         num.append(0)
 
 # Please write your code here.
+print(command)
