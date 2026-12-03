@@ -10,4 +10,4 @@ for i in range(n):
             if A[m] >= A[j] >= A[i]:
                 cnt += 1
 
-print(cnt)
+print(cnt
