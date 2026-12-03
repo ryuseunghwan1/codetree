@@ -13,4 +13,4 @@ for i in range(n):
         temp += abs(j - i) * arr[j]
     cnt = min(cnt, temp)
 
-print(cnt)
+print(cnt
