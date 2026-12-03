@@ -17,3 +17,4 @@ for i in range(len(A)):
 
 # 결과 출력
 print(cnt)
+
