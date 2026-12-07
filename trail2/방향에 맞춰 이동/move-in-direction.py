@@ -4,15 +4,17 @@ dir = [move[0] for move in moves]
 dist = [int(move[1]) for move in moves]
 
 # Please write your code here.
-x, y = 0 , 0
-for i in range(n):
-    if dir[i] == 'N':
-        y += dist[i]
-    elif dir[i] == 'E':
-        x += dist[i]
-    elif dir[i] == 'S':
-        y -= dist[i]
-    else:
-        x -= dist[i]
+x, y = 0, 0
+dx , dy = [1, -1, 0, 0], [0, 0, -1, 1]
 
-print(x,  y)
+for i, j in moves:
+    if i == 'E':
+        x += dx[0] * int(j)
+    elif i == 'W':
+        x += dx[1] * int(j)
+    elif i == 'S':
+        y += dy[2] * int(j)
+    elif i == 'N':
+        y += dy[3] * int(j)
+
+print(x, y)
