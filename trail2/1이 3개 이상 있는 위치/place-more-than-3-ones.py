@@ -16,3 +16,6 @@ for i in range(n):
             if in_range(nx, ny) and grid[nx][ny] == 1:
                 cnt += 1
         if cnt >= 3:
+            ans += 1
+
+print(ans)
