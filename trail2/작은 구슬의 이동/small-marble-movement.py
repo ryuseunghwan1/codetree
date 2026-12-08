@@ -1,21 +1,29 @@
-n, t = map(int, input().split())
-r, c, d = input().split()
-r, c = int(r), int(c)
+n, t = tuple(map(int, input().split()))
+x, y, c_dir = tuple(input().split())
 
-# 방향별 이동량 (행 변화, 열 변화)
-move = {'U': (-1, 0), 'D': (1, 0), 'L': (0, -1), 'R': (0, 1)}
-# 벽에 부딪혔을 때 뒤집히는 방향
-flip = {'U': 'D', 'D': 'U', 'L': 'R', 'R': 'L'}
+mapper = {
+    'R': 0,
+    'D': 1,
+    'U': 2,
+    'L': 3
+}
 
-time = 0
-while time < t:
-    dr, dc = move[d]
-    nr, nc = r + dr, c + dc
+x, y, move_dir = int(x) -1, int(y) -1, mapper[c_dir]
 
-    # 다음 칸이 벽 바깥이면 → 방향 전환 (1초 소모, 위치는 그대로)
-    if nr < 1 or nr > n or nc < 1 or nc > n:
-        d = flip[d]
+
+dxs = [0, 1, -1, 0]
+dys = [1, 0, 0 -1]
+
+def in_range(x, y):
+    return 0 <= x < n and 0 <= y < n
+
+for _ in range(t):
+    nx, ny = x + dxs[move_dir] , y + dys[move_dir]
+
+    if in_range(nx, ny):
+        x , y = nx, ny
     else:
-        r, c = nr, nc   # 정상 이동
-    time += 1
+        move_dir = 3 - move_dir
+
+print(x + 1, y + 1)
 
