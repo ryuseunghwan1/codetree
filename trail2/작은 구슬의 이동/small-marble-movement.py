@@ -19,4 +19,3 @@ while time < t:
         r, c = nr, nc   # 정상 이동
     time += 1
 
-print(r, c)
