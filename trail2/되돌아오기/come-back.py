@@ -16,7 +16,7 @@ dy = {
 
 x,y = 0,0
 time = 0
-answer = 0
+answer = -1
 
 
 for _ in range(n):
@@ -30,7 +30,7 @@ for _ in range(n):
 
         if x == 0 and y == 0:
             answer = time
-    if answer != 0:
+    if answer != -1:
         break
 
 print(answer)
