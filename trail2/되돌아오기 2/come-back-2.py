@@ -25,6 +25,6 @@ for cmd in cmds:
         answer = time
         break
 
-print(answer)
+print(answer
 
 
