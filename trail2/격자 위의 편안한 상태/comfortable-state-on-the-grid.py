@@ -15,4 +15,4 @@ for _ in range(m):
     for i in range(4):
         cnt += grid[r + dr[i]][c + dc[i]]  # 인접한 칸이 칠해져 있으면 1이 더해짐
 
-    print(1 if cnt == 3 else 0)
+    print(1 if cnt == 3 else 0
