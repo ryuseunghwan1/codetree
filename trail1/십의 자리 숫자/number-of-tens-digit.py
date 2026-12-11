@@ -8,4 +8,4 @@ for j in arr_1:
         break    
 
 for i in range(9):
-    print(f'{i+1} - {arr[i]}'
+    print(f'{i+1} - {arr[i]}')
