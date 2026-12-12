@@ -29,4 +29,4 @@ def main():
                 ans += cnt[i][j]
     print(ans)
 
-main()
+main(
