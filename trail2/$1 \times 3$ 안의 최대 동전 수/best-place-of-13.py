@@ -13,4 +13,4 @@ for i in range(n):
         if current_coins > max_coins:
             max_coins = current_coins
 
-print(max_coins)
+print(max_coins
