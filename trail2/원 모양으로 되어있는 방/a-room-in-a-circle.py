@@ -15,4 +15,4 @@ for s in range(n - 1):
     cost = cost - total + a[s] * n
     best = min(best, cost)
 
-print(best
+print(best)
