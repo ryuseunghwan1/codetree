@@ -20,4 +20,4 @@ def main():
 
     print(total - best_save)
 
-main()
+main(
