@@ -10,4 +10,4 @@ else:
     if age >= 19:
         print("WOMAN")
     else:
-        print("GIRL"
+        print("GIRL")
