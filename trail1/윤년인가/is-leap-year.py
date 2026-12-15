@@ -6,4 +6,4 @@ if num % 4 == 0:
     else:
         print('true')
 else:
-    print('false'
+    print('false')
