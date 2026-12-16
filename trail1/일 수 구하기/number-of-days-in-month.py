@@ -13,4 +13,4 @@ else:
     if n % 2 == 0:
         print("31")
     else:
-        print("30"
+        print("30")
