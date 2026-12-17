@@ -5,4 +5,4 @@ for i in arr:
     cnt[i-1] += 1
 
 for j in cnt:
-    print(j)
+    print(j
