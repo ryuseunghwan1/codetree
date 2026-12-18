@@ -26,4 +26,4 @@ for j in arr_1:
         break    
 
 for i in range(9, -1, -1):
-    print(f'{ (i+1)*10 } - {arr[i]}'
+    print(f'{ (i+1)*10 } - {arr[i]}')
