@@ -1,12 +1,18 @@
 n = int(input())
 arr = list(map(int, input().split()))
 
-# Please write your code here.
-cnt = arr[0] * arr[1]
-for i  in range(2, n):
-    if (cnt % arr[i] == 0) or (arr[i] % cnt == 0):
-        cnt = cnt
-    else:
-        cnt *= arr[i]
+def gcd(a, b):
+    if b == 0:
+        return a
+    return gcd(b, a % b)
 
-print(cnt)
+def lcm_all(idx):
+    if idx == 0:
+        return arr[0]
+
+    prev = lcm_all(idx - 1)
+    return prev * arr[idx] // gcd(prev, arr[idx])
+
+print(lcm_all(n - 1))
+
+
