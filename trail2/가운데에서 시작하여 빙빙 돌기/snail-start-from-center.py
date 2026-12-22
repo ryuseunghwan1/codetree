@@ -17,7 +17,7 @@ while num < n * n:
         for _ in range(length):
             x += dxs[d]
             y += dys[d]
-            if ot (0 <= x < n and 0 <= y < n):
+            if not (0 <= x < n and 0 <= y < n):
                 break
             num += 1
             grid[x][y] = num
