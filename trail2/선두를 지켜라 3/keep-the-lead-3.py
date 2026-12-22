@@ -27,4 +27,4 @@ for i in range(1, len(pos_a)):
         count += 1
         prev = curl
 
-print(count
+print(count)
