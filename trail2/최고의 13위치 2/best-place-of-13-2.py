@@ -17,4 +17,4 @@ for r1 in range(n):
 
                 ans = max(ans, coins(r1, c1) + coins(r2, c2))
 
-print(ans
+print(ans)
