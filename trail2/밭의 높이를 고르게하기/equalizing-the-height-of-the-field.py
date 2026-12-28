@@ -13,4 +13,4 @@ for i in range(N - T + 1):
 
     ans = min(ans , cost)
 
-print(ans
+print(ans)
