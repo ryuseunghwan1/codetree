@@ -7,18 +7,15 @@ for _ in range(N):
     candy.append(c)
     pos.append(p)
 
-# Please write your code here.
+arr = [0] * (max(pos) + 1)          # ① 위치를 그대로 인덱스로 쓰기
 
+for i, j in zip(pos, candy):
+    arr[i] += j                     # ② = 대신 +=
 
-arr = [0] * max(pos)
+cnt = 0
+ans = 2 * K + 1
 
-for i, j in zip(pos,candy):
-    arr[i-1] = j
-
-cnt = 0 
-ans = 2*K + 1
-
-for k in range(max(pos) - ans):
-    cnt = max(cnt , max(arr[k:ans+k])
+for k in range(max(pos) + 1):       # ③ 범위를 끝까지
+    cnt = max(cnt, sum(arr[k:ans + k]))   # ④ max → sum, ⑤ 괄호 닫기
 
 print(cnt)
