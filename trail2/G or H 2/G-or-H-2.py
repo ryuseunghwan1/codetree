@@ -19,4 +19,4 @@ for i in range(n):
         if g == 0 or h == 0 or g == h:
             ans = max(ans, people[j][0] - people[i][0])
 
-print(ans
+print(ans)
