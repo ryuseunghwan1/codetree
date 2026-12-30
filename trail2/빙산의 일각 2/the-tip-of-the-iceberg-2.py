@@ -11,4 +11,4 @@ for i in range(max(h) + 1):               # 해수면 높이 s = i
                 ans += 1                  # 새 덩어리 시작
     cnt = max(cnt, ans)
 
-print(cnt
+print(cnt)
