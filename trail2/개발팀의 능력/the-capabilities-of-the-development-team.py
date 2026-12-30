@@ -22,4 +22,4 @@ for i in range(5):
 
                 ans = min(ans, max(t1,t2,t3)- min(t1, t2, t3))
 
-print(ans if ans != float('inf') else -1
+print(ans if ans != float('inf') else -1)
