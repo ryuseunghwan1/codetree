@@ -22,4 +22,4 @@ for i in range(n):
     
     cnt = min(array, cnt)
 
-print(cnt
+print(cnt)
